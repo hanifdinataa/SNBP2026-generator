@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4079479040912824"
+    crossorigin="anonymous"></script>
+  <meta name="google-adsense-account" content="ca-pub-9043093760463762">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="6iGJm9FhpM5PaGmKB2ocmh_lD8G87wqhUcNdMAmRuqU" />
+  <meta name="description"
+    content="SNBP Generator 2026 | Fake Lolos/ Gagal | Template Lolos SNBP 2026 |SNMPTN For Fun Only. SELAMAT! ANDA DINYATAKAN LULUS SELEKSI SNBP 2026. Silakan lakukan pendaftaran ulang. Status penerimaan Anda sebagai mahasiswa akan ditetapkan setelah PTN tujuan melakukan verifikasi data akademik (rapor dan/atau portofolio)." />
+  <meta name="keywords"
+    content="snbp generator, template snbp, template snbp 2026, fake snbp, fake generator snbp, fake lolos snbp, fake lulus snbp, snbp 2026, fake snbp 2026, fake snmptn, generator snmptn, template snmptn, fake tidak lolos snbp, generator snbp gagal, fake snbp anugrahbodi, selamat! anda dinyatakan lulus seleksi snbp 2026, anugrahbodi" />
+  <title>SNBP Generator 2026 (FAKE) </title>
+  <link rel="stylesheet" href="result-theme.css">
+  <link rel="stylesheet" href="ui-shell.css">
+</head>
+
+<body id="body">
+<div id="blocks">
+  <section class="abc input-shell">
+    <div class="input-shell-head">
+      <p class="credit-line">
+        <!-- Made with &#10084; by
+        <a href="https://github.com/anuGrahbodi">Your Admirer</a> -->
+      </p>
+      <h2 class="input-shell-title">
+        SNBP GENERATOR
+        <span class="year-pill">2026</span>
+      </h2>
+      <p class="input-shell-subtitle">
+        <!-- Isi data kamu, pilih mode hasil, lalu klik GENERATE. -->
+      </p>
+    </div>
+
+    <div class="input-grid">
+      <div class="input-card">
+        <label class="field-label" for="toggleRedBlue">Mode Hasil</label>
+        <button id="toggleRedBlue" onclick="changeKabKot()">Lulus/ biru</button>
+      </div>
+
+      <div class="input-card">
+        <label class="field-label" for="input-year">Tahun Seleksi</label>
+        <input id="input-year" type="number" placeholder="2024/2025/2026" value="2026"
+          onInput="updateThnText(this.value)">
+      </div>
+
+      <div class="input-card input-card-wide">
+        <label class="field-label" for="inisn">NISN</label>
+        <div class="input-action-row">
+          <input type="number" id="inisn" placeholder="NISN">
+          <button onclick="generateRandom1()">Randomize NISN</button>
+        </div>
+      </div>
+
+      <div class="input-card input-card-wide">
+        <label class="field-label" for="inoreg">Nomro Registrasi</label>
+        <div class="input-action-row">
+          <input type="number" id="inoreg" placeholder="Nomor Registrasi">
+          <button onclick="generateRandom2()">Randomize NoReg</button>
+        </div>
+      </div>
+
+      <div class="input-card input-card-wide">
+        <label class="field-label" for="inama">Namamu</label>
+        <input type="text" id="inama" placeholder="Nama Anda">
+      </div>
+
+      <div id="redm" class="input-card input-card-full">
+        <span class="field-group-title">Data Kelulusan (Mode Biru)</span>
+        <div class="inner-grid">
+          <div class="input-card">
+            <label class="field-label" for="iuniv">Nama Kampus</label>
+            <input type="text" id="iuniv" list="univs" placeholder="Nama Kampus">
+          </div>
+
+          <div class="input-card">
+            <label class="field-label" for="iprodi">Program Studi</label>
+            <div class="double-row">
+              <select id="dropdownBoxes">
+                <option>--jenjang--</option>
+                <option value="S1">S1</option>
+                <option value="D4">D4</option>
+                <option value="D3">D3</option>
+                <option value="D2">D2</option>
+                <option value="D1">D1</option>
+              </select>
+              <input type="text" id="iprodi" list="jurusans" placeholder="Jurusan">
+            </div>
+          </div>
+
+          <div class="input-card input-card-full">
+            <label class="field-label" for="ilink">Link Penerimaan Kampus</label>
+            <div class="input-action-row">
+              <input type="text" id="ilink" placeholder="https://penerimaan.mit.ac.id">
+              <button onclick="alertLink()">Link</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="input-card">
+        <label class="field-label" for="idate">Tanggal Lahir</label>
+        <input type="date" id="idate" name="Tanggal Lahirmu">
+      </div>
+
+      <div class="input-card">
+        <label class="field-label" for="isch">Asal Sekolah</label>
+        <input type="text" id="isch" placeholder="SMAN 1 Gotham">
+      </div>
+
+      <div class="input-card input-card-wide">
+        <label class="field-label" for="kabBoxes">Kamu tinggal di</label>
+        <div class="double-row">
+          <select id="kabBoxes">
+            <option>--cat--</option>
+            <option value="aa">Kabupaten</option>
+            <option value="bb">Kota</option>
+          </select>
+          <input type="text" id="iname-kab-kot" list="kabKots" placeholder="kab/kot">
+        </div>
+      </div>
+
+      <div class="input-card input-card-wide">
+        <label class="field-label" for="iprov">Provinsimu</label>
+        <input type="text" id="iprov" list="provs" placeholder="Provinsimu">
+      </div>
+    </div>
+
+    <div class="input-footer">
+      <button class="btn-primary" onclick="displayInput(); generateQRCode();">GENERATE</button>
+      <!-- <button class="btn-muted" onclick="alertAuthor()">Instagram</button>
+      <button class="btn-muted" onclick="alertLinkedIn()">LinkedIn</button> -->
+      <!-- <button onclick="alertNote()">Note</button>
+      <button onclick="alertFeedback()">Feedback</button>
+      <button onclick="alertAuthor()">Author</button>
+      <button onclick="alertTutorial()">TUTORIAL</button>
+      <button onclick="goComment()">Kasih Komentar</button>
+      <button onclick="playLatch()">Now I've got you in my space (add/rmv)</button>
+      <span id="latch-screen"></span>
+      <span id="pamungkas-screen"></span>
+      button onclick="otodu()">Merah SNBP? Biar tau arah dan belajar SNBT, join EDUCOMMS FREE (author juga yg buat :D)< -->
+      <!-- <button class="btn-muted" onclick="hideMenu()">Sembunyikan Menu</button> -->
+    </div>
+
+    <datalist id="univs"></datalist>
+    <datalist id="jurusans"></datalist>
+    <datalist id="kabKots"></datalist>
+    <datalist id="provs"></datalist>
+
+    <div id="latch-screen"></div>
+  </section>
+</div>
+  <div id="main" class="main">
+    <div id="main-route" class="main-route">
+      <div id="index" class="index">
+      </div>
+    </div>
+  </div>
+
+  <div id="uiverse-alert-root">
+    <div id="uiverse-alert-overlay" class="uiverse-alert-overlay">
+      <div class="card">
+        <div class="header">
+          <span class="icon">
+            <svg fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+              <path clip-rule="evenodd"
+                d="M18 3a1 1 0 00-1.447-.894L8.763 6H5a3 3 0 000 6h.28l1.771 5.316A1 1 0 008 18h1a1 1 0 001-1v-4.382l6.553 3.276A1 1 0 0018 15V3z"
+                fill-rule="evenodd"></path>
+            </svg>
+          </span>
+          <p id="uiverse-alert-title" class="alert">New message!</p>
+        </div>
+
+        <p id="uiverse-alert-message" class="message"></p>
+
+        <div class="actions">
+          <button id="uiverse-alert-yes" class="read" type="button">YA</button>
+          <button id="uiverse-alert-no" class="mark-as-read" type="button">TIDAK</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="qrcode-engine-snbp.js"></script>
+  <script src="snbp-controller.js"></script>
+</body>
+
+</html>
